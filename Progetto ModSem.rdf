@@ -1,0 +1,761 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms/"
+     xml:base="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+     xmlns:vann="http://www.semanticweb.org/irisd/ontologies/2026/3/untitled-ontology-4#vann:"
+     xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:tvprograms="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms">
+        <owl:imports rdf:resource="http://www.w3.org/2004/02/skos/core"/>
+        <dc:creator>Iris Di Girolamo</dc:creator>
+        <dc:date>2026-06-11</dc:date>
+        <dc:description>Un&apos;Ontologia formale per collegare, organizzare e descrivere i programmi televisivi all&apos;interno dei cataloghi digitali e delle piattaforme streaming, favorendo l&apos;interoperabilità tramite il paradigma dei Linked Data.</dc:description>
+        <dc:title>Ontologia dei Programmi Televisivi e dei Cataloghi Online</dc:title>
+        <vann:preferredNamespacePrefix>TvProg</vann:preferredNamespacePrefix>
+        <vann:preferredNamespaceUri>http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms</vann:preferredNamespaceUri>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/creator -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/date -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/date"/>
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/description -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/description">
+        <dc:description xml:lang="it">Un&apos;Ontologia formale per collegare, organizzare e descrivere i programmi televisivi all&apos;interno dei cataloghi digitali e delle piattaforme streaming, favorendo l&apos;interoperabilità tramite il paradigma dei Linked Data.</dc:description>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/title -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/title">
+        <dc:title xml:lang="it">Ontologia dei Programmi Televisivi e Cataloghi online</dc:title>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/irisd/ontologies/2026/3/untitled-ontology-4#vann:preferredNamespacePrefix -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/irisd/ontologies/2026/3/untitled-ontology-4#vann:preferredNamespacePrefix">
+        <vann:preferredNamespacePrefix>TvProg</vann:preferredNamespacePrefix>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/irisd/ontologies/2026/3/untitled-ontology-4#vann:preferredNamespaceUri -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/irisd/ontologies/2026/3/untitled-ontology-4#vann:preferredNamespaceUri"/>
+    
+
+
+    <!-- http://www.w3.org/2000/01/rdf-schema#label -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2000/01/rdf-schema#label">
+        <rdfs:label xml:lang="it">Ontologia Programmi Televisivi</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#closeMatch -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#closeMatch"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/2001/XMLSchema#date -->
+
+    <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#affiancatoDa -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#affiancatoDa">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#ConduttorePrincipale"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#CoConduttore"/>
+        <rdfs:comment xml:lang="it">Collega un Conduttore Principale al rispettivo Co-Conduttore che lo supporta all&apos;interno di un programma televisivo.</rdfs:comment>
+        <rdfs:label>affiancatoDa</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#contiene -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#contiene">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Programma"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#UnitàNarrativa"/>
+        <rdfs:comment xml:lang="it">Relazione di composizione generale utilizzata per indicare che un&apos;entità strutturale o un catalogo include altre unità al suo interno.</rdfs:comment>
+        <rdfs:label>contiene</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#diffondeContenuto -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#diffondeContenuto">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BroadcastEvent"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#UnitàNarrativa"/>
+        <rdfs:comment xml:lang="it">Collega l&apos;atto pratico della messa in onda alla specifica unità narrativa (es.Puntata) che viene trasmessa.</rdfs:comment>
+        <rdfs:label>diffondeContenuto</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#haEdizione -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#haEdizione">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Programma"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Edizione"/>
+        <rdfs:comment xml:lang="it">Relazione gerarchica che collega un Programma alle sue specifiche edizioni.</rdfs:comment>
+        <rdfs:label>haEdizione</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#haRuolo -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#haRuolo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Agente"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Ruolo"/>
+        <rdfs:comment xml:lang="it">Collega un Agente (in particolare una persona) al ruolo professionale spcifico che ricopre all&apos;interno del contesto televisivo.</rdfs:comment>
+        <rdfs:label>haRuolo</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#haTarget -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#haTarget">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Programma"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#TargetAudience"/>
+        <rdfs:comment xml:lang="it">Collega un programma televisivo al suo pubblico di riferimento.</rdfs:comment>
+        <rdfs:label>haTarget</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#partecipaA -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#partecipaA">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Persona"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Programma"/>
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#haRuolo"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#ruoloIn"/>
+        </owl:propertyChainAxiom>
+        <rdfs:comment xml:lang="it">Collega una persona ad un programma televisivo in base al ruolo ricoperto.</rdfs:comment>
+        <rdfs:label>partecipaA</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#prodottoDa -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#prodottoDa">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#produce"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Programma"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Organizzazione"/>
+        <rdfs:comment xml:lang="it">Specifica l&apos;organizzazione, la casa di produzione o l&apos;emittente televisiva che ha realizzato e finanziato il programma.</rdfs:comment>
+        <rdfs:label>prodottoDa</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#produce -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#produce">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Organizzazione"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Programma"/>
+        <rdfs:comment xml:lang="it">Collega un&apos;organizzazione o una casa di produzione indipendente al programma televisivo che realizza o finanzia.</rdfs:comment>
+        <rdfs:label>produce</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#ruoloIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#ruoloIn">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Ruolo"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Programma"/>
+        <rdfs:comment xml:lang="it">Collega un un ruolo professionale al programma televisivo in cui opera.</rdfs:comment>
+        <rdfs:label>ruoloIn</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#trasmessoDa -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#trasmessoDa">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#trasmette"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Programma"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Organizzazione"/>
+        <rdfs:comment xml:lang="it">Collega un programma televisivo o un&apos;unità narrativa all&apos;organizzazione o emittente televisiva che lo manda in onda linearmente o lo distribuisce.</rdfs:comment>
+        <rdfs:label>trasmessoDa</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#trasmessoDaOrganizzazione -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#trasmessoDaOrganizzazione">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BroadcastEvent"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Organizzazione"/>
+        <rdfs:comment xml:lang="it">Collega un evento di trasmissione all&apos;emittente o organizzazione che televisiva che lo diffonde.</rdfs:comment>
+        <rdfs:label>trasmessoDaOrganizzazione</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#trasmette -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#trasmette">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Organizzazione"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Programma"/>
+        <rdfs:comment xml:lang="it">Collega un&apos;organizzazione o un&apos;emittente televisiva al programma che include all&apos;interno del proprio palinsesto lineare o catalogo digitale.</rdfs:comment>
+        <rdfs:label>trasmette</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#annoInizioEdizione -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#annoInizioEdizione">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Edizione"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment xml:lang="it">Indica l&apos;anno in cui è iniziata la messa in onda di una specifica edizione di un programma televisivo.</rdfs:comment>
+        <rdfs:label>annoInizioEdizione</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#dataMessaInOnda -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#dataMessaInOnda">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BroadcastEvent"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment xml:lang="it">Indica l&apos;esatta data in cui un&apos;unità narrativa è stata trasmessa linearmente o pubblicata sul catalogo online.</rdfs:comment>
+        <rdfs:label>dataMessaInOnda</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#haTitolo -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#haTitolo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Programma"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="it">il nome ufficiale del programma televisivo, di un&apos;edizione o di una puntata specifica.</rdfs:comment>
+        <rdfs:label>haTitolo</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Agente -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Agente">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Programma"/>
+        <rdfs:comment xml:lang="it">Rappresenta entità quali persona, organizzazione e Target Audience.</rdfs:comment>
+        <rdfs:label>Agente</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BroadcastEvent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BroadcastEvent">
+        <rdfs:comment xml:lang="it">Rappresenta l&apos;evento reale in cui un&apos;unità narrativa viene diffusa tramite un palinsesto lineare o inserita in una piattaforma digitale.</rdfs:comment>
+        <rdfs:label>BroadcastEvent</rdfs:label>
+        <skos:closeMatch>https://schema.org/BroadcastEvent</skos:closeMatch>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#CoConduttore -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#CoConduttore">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Conduttore"/>
+        <rdfs:comment xml:lang="it">Identifica la figura professionale che affianca il conduttore principale nella gestione del programma televisivo.</rdfs:comment>
+        <rdfs:label>CoConduttore</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Conduttore -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Conduttore">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Ruolo"/>
+        <rdfs:comment xml:lang="it">Identifica le figure professionali responsabili della presentazione, della gestione e della guida di un programma o di uno spettacolo televisivo.</rdfs:comment>
+        <rdfs:label>Conduttore</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#ConduttorePrincipale -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#ConduttorePrincipale">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Conduttore"/>
+        <rdfs:comment xml:lang="it">Rappresenta la figura cardine a cui è affidata la gestione e la guida di un programma televisivo.</rdfs:comment>
+        <rdfs:label>ConduttorePrincipale</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Edizione -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Edizione">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#contiene"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Puntata"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#UnitàNarrativa"/>
+        <rdfs:comment xml:lang="it">Struttura seriale di livello intermedio che raggruppa un insieme di episodi trasmessi in un determinato arco temporale.</rdfs:comment>
+        <rdfs:label xml:lang="it">Edizione</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Organizzazione -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Organizzazione">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Agente"/>
+        <rdfs:comment xml:lang="it">Rappresenta emittenti televisive (es. Rai, Ballandi, Mediaset, ecc.) coinvolte nella produzione e distribuzione.</rdfs:comment>
+        <rdfs:label>Organizzazione</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Persona -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Persona">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Agente"/>
+        <rdfs:comment xml:lang="it">Rappresenta i singoli individui umani che partecipano a vario titolo ad un programma.</rdfs:comment>
+        <rdfs:label>Persona</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Programma -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Programma">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#contiene"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#UnitàNarrativa"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#haEdizione"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Edizione"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:comment xml:lang="it">Rappresenta l&apos;entità concettuale di un&apos;opera audiovisiva prodotta e diffusa per la televisione o le piattaforme digitali.</rdfs:comment>
+        <rdfs:label>Programma</rdfs:label>
+        <skos:closeMatch>https://schema.org/TVSeries</skos:closeMatch>
+        <skos:closeMatch>https://www.wikidata.org/wiki/Q15416</skos:closeMatch>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Puntata -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Puntata">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#UnitàNarrativa"/>
+        <rdfs:comment xml:lang="it">Singola unità narrativa e temporale che fa parte di un&apos;edizione di un programma televisivo.</rdfs:comment>
+        <rdfs:label>Puntata</rdfs:label>
+        <skos:closeMatch>https://schema.org/TVEpisode</skos:closeMatch>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Ruolo -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Ruolo">
+        <rdfs:comment xml:lang="it">Classe che rappresenta la funzione o la posizione specifica ricoperta da un individuo all&apos;interno di un contesto produttivo o narrativo</rdfs:comment>
+        <rdfs:label>Ruolo</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#TalentShow -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#TalentShow">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Programma"/>
+        <rdfs:comment xml:lang="it">Sotto-classe di Programma che identifica i programmi televisivi d&apos;intrattenimento in cui i concorrenti si sfidano mostrando le proprie abilità (es. Ballando Con Le Stelle)</rdfs:comment>
+        <rdfs:label>TalentShow</rdfs:label>
+        <skos:closeMatch>https://www.wikidata.org/wiki/Q1484397</skos:closeMatch>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#TargetAudience -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#TargetAudience">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:oneOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#TargetAdulti"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#TargetFamiglie"/>
+                    <rdf:Description rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#TargetRagazzi"/>
+                </owl:oneOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Agente"/>
+        <rdfs:comment xml:lang="it">Rappresenta il pubblico di riferimento o il target a cui è specificatamente destinata un&apos;unità narrativa.</rdfs:comment>
+        <rdfs:label>TargetAudience</rdfs:label>
+        <skos:closeMatch>https://www.wikidata.org/wiki/Q2604680</skos:closeMatch>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#UnitàNarrativa -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#UnitàNarrativa">
+        <rdfs:comment xml:lang="it">Rappresenta la struttura logica del contenuto televisivo (es. edizione e puntata).</rdfs:comment>
+        <rdfs:label>UnitàNarrativa</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#AmiciDiMariaDeFilippi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#AmiciDiMariaDeFilippi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#TalentShow"/>
+        <tvprograms:haEdizione rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#AmiciEdizione2023"/>
+        <tvprograms:haTarget rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#TargetRagazzi"/>
+        <tvprograms:trasmessoDa rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Mediaset"/>
+        <tvprograms:haTitolo>Amici Di Maria De Filippi</tvprograms:haTitolo>
+        <rdfs:comment xml:lang="it">Programma televisivo di tipo Talent Show ideato e condotto da Maria De Filippi, incentrato sulla competizione artistica tra allievi di canto e ballo.</rdfs:comment>
+        <rdfs:label>AmiciDiMariaDeFilippi</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#AmiciEdizione2023 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#AmiciEdizione2023">
+        <rdf:type rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Edizione"/>
+        <tvprograms:contiene rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#AmiciPuntataSerale1"/>
+        <tvprograms:annoInizioEdizione rdf:datatype="http://www.w3.org/2001/XMLSchema#int">2022</tvprograms:annoInizioEdizione>
+        <rdfs:comment xml:lang="it">Specifica stagione del programma &quot;Amici di Maria De Filippi&quot; andata in onda nel corso dell&apos;anno accademico 2022-2023.</rdfs:comment>
+        <rdfs:label>AmiciEdizione2023</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#AmiciPuntataSerale1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#AmiciPuntataSerale1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Puntata"/>
+        <tvprograms:dataMessaInOnda rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2023-03-18</tvprograms:dataMessaInOnda>
+        <rdfs:comment xml:lang="it">Singolo episodio corrispondente alla prima punta della fase serale ell&apos;edizione &quot;Amici di Maria De Filippi 2023&quot;.</rdfs:comment>
+        <rdfs:label>AmiciPuntataSerale1</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BallandiMultimedia -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BallandiMultimedia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Organizzazione"/>
+        <rdfs:comment xml:lang="it">Casa di produzione televisiva italiana indipendente che produce e realizza il programma &quot;Ballando Con Le Stelle&quot; per conto della Rai.</rdfs:comment>
+        <rdfs:label>BallandiMultimedia</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BallandoConLeStelle -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BallandoConLeStelle">
+        <rdf:type rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#TalentShow"/>
+        <tvprograms:haEdizione rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BallandoEdizione2020"/>
+        <tvprograms:haTarget rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#TargetAdulti"/>
+        <tvprograms:haTarget rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#TargetFamiglie"/>
+        <tvprograms:prodottoDa rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BallandiMultimedia"/>
+        <tvprograms:trasmessoDa rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Rai"/>
+        <tvprograms:haTitolo>&quot;Ballando Con Le Stelle&quot;</tvprograms:haTitolo>
+        <rdfs:comment xml:lang="it">Talent Show e programma d&apos;intrattenimento della prima serata di Rai 1, adattamento italiano del format britannico Strictly Come Dancing, incentrato su una competizione di danza tra celebrità affiancate da ballerini professionisti.</rdfs:comment>
+        <rdfs:label>BallandoConLeStelle</rdfs:label>
+        <rdfs:seeAlso rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.wikidata.org/wiki/Q23055504</rdfs:seeAlso>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BallandoEdizione2020 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BallandoEdizione2020">
+        <rdf:type rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Edizione"/>
+        <tvprograms:contiene rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BallandoPuntataFinale2020"/>
+        <tvprograms:annoInizioEdizione rdf:datatype="http://www.w3.org/2001/XMLSchema#int">2020</tvprograms:annoInizioEdizione>
+        <rdfs:comment xml:lang="it">Specifica edizione del programma &quot;Ballando Con Le Stelle&quot; prodotta e mandata in onda nel corso di settembre-novembre 2020.</rdfs:comment>
+        <rdfs:label>BallandoEdizione2020</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BallandoPuntataFinale2020 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BallandoPuntataFinale2020">
+        <rdf:type rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Puntata"/>
+        <tvprograms:dataMessaInOnda rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2020-11-21</tvprograms:dataMessaInOnda>
+        <rdfs:comment xml:lang="it">Unità conclusiva dell&apos;edizione 2020 del programma, durante la quale viene decretata la coppia vincitrice della competizione.</rdfs:comment>
+        <rdfs:label>BallandoPuntataFinale2020</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#CoConduttoreBallando -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#CoConduttoreBallando">
+        <rdf:type rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#CoConduttore"/>
+        <tvprograms:ruoloIn rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BallandoConLeStelle"/>
+        <rdfs:comment xml:lang="it">Rappresenta l&apos;incarico di Co-conduzione all&apos;interno del programma &quot;Ballando Con Le Stelle&quot;.</rdfs:comment>
+        <rdfs:label>CoConduttoreBallando</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#ConduttoreAmici -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#ConduttoreAmici">
+        <rdf:type rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#ConduttorePrincipale"/>
+        <tvprograms:ruoloIn rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#AmiciDiMariaDeFilippi"/>
+        <rdfs:comment xml:lang="it">Rappresenta l&apos;incarico professionale e mansioni legate alla presentazione e alla conduzione artistica del programma &quot;Amici Di Maria De Filippi&quot;.</rdfs:comment>
+        <rdfs:label>ConduttoreAmici</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#ConduttoreBallando -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#ConduttoreBallando">
+        <rdf:type rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#ConduttorePrincipale"/>
+        <tvprograms:affiancatoDa rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#PaoloBelli"/>
+        <tvprograms:ruoloIn rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BallandoConLeStelle"/>
+        <rdfs:comment xml:lang="it">Rappresenta l&apos;incarico professionale e le mansioni legate alla conduzione artistica e alla presentazione dello show &quot;Ballando Con Le Stelle&quot;</rdfs:comment>
+        <rdfs:label>ConduttoreBallando</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#MariaDeFilippi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#MariaDeFilippi">
+        <rdf:type rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Persona"/>
+        <tvprograms:haRuolo rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#ConduttoreAmici"/>
+        <rdfs:comment xml:lang="it">Celebre conduttrice, autrice e produttrice televisiva italiana, figura centrale della rete Mediaset e alla guida del programma &quot;Amici Di Maria De FIlippi&quot;.</rdfs:comment>
+        <rdfs:label>MariaDeFilippi</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Mediaset -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Mediaset">
+        <rdf:type rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Organizzazione"/>
+        <rdfs:comment xml:lang="it">E&apos; un&apos;azienda italiana attiva nell&apos;ambito dei media e della comunicazione, specializzata nella produzione e distribuzione televisiva in chiaro e a pagamento su più piattaforme. Agisce come editore e distributore del programma &quot;Amici Di Maria De Filippi&quot; tramite i propri canali.</rdfs:comment>
+        <rdfs:label>Mediaset</rdfs:label>
+        <rdfs:seeAlso rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.wikidata.org/wiki/Q368151</rdfs:seeAlso>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#MessaInOndaFinaleBallando2020 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#MessaInOndaFinaleBallando2020">
+        <rdf:type rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BroadcastEvent"/>
+        <tvprograms:diffondeContenuto rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BallandoPuntataFinale2020"/>
+        <tvprograms:trasmessoDaOrganizzazione rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Rai"/>
+        <rdfs:comment xml:lang="it">Rappresenta l&apos;evento di trasmissione relativo alla messa in onda della puntata finale del programma &quot;Ballando Con Le Stelle&quot; durante la stagione televisiva 2020.</rdfs:comment>
+        <rdfs:label>MessaInOndaFinaleBallando2020</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#MillyCarlucci -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#MillyCarlucci">
+        <rdf:type rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Persona"/>
+        <tvprograms:haRuolo rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#ConduttoreBallando"/>
+        <rdfs:comment xml:lang="it">Celebre conduttrice televisiva, autrice, figura centrale e volto storico alla guida del programma &quot;Ballando Con Le Stelle&quot; fin dalla sua prima edizione.</rdfs:comment>
+        <rdfs:label>MillyCarlucci</rdfs:label>
+        <rdfs:seeAlso rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.wikidata.org/wiki/Q273073</rdfs:seeAlso>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#PaoloBelli -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#PaoloBelli">
+        <tvprograms:haRuolo rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#CoConduttoreBallando"/>
+        <rdfs:comment xml:lang="it">Musicista e Conduttore Televisivo Italiano. Noto storicamente per essere stato il leader del gruppo &quot;Ladri di Biciclette&quot; e per il suo ruolo di supporto a Milly Carlucci nella trasmissione &quot;Ballando Con Le Stelle&quot;.</rdfs:comment>
+        <rdfs:label>PaoloBelli</rdfs:label>
+        <rdfs:seeAlso>https://www.wikidata.org/wiki/Q775557</rdfs:seeAlso>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Rai -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Rai">
+        <rdf:type rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Organizzazione"/>
+        <rdfs:comment xml:lang="it">Radiotelevisione Italiana, è la società concessionaria in esclusiva del Servizio Pubblico radiotelevisivo e multimediale.</rdfs:comment>
+        <rdfs:label>Rai</rdfs:label>
+        <rdfs:seeAlso rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://www.wikidata.org/wiki/Q19616</rdfs:seeAlso>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#RaimondoTodaro -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#RaimondoTodaro">
+        <rdf:type rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Persona"/>
+        <tvprograms:haRuolo rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#RuoloTodaroAmici"/>
+        <tvprograms:haRuolo rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#RuoloTodaroBallando"/>
+        <rdfs:comment xml:lang="it">Ballerino professionista, coreografo e personaggio televisivo, noto per i suoi ruoli sia nel programma &quot;Ballando Con Le Stelle&quot; (nel ruolo di insegnante per i Vip partecipanti) e &quot;Amici Di Maria De FIlippi&quot; (nel ruolo di professore assegnato al banco della categoria ballo).</rdfs:comment>
+        <rdfs:label>RaimondoTodaro</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#RuoloTodaroAmici -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#RuoloTodaroAmici">
+        <rdf:type rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Ruolo"/>
+        <tvprograms:ruoloIn rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#AmiciEdizione2023"/>
+        <rdfs:comment xml:lang="it">Rappresenta il ruolo specifico di professore assegnato al banco della categoria ballo all&apos;interno del programma televisivo &quot;Amici Di Maria De FIlippi&quot;.</rdfs:comment>
+        <rdfs:label>RuoloTodaroAmici</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#RuoloTodaroBallando -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#RuoloTodaroBallando">
+        <rdf:type rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#Ruolo"/>
+        <tvprograms:ruoloIn rdf:resource="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#BallandoEdizione2020"/>
+        <rdfs:comment xml:lang="it">Rappresenta il ruolo specifico di insegnate di ballo ricoperto da Raimondo Todaro all&apos;interno del programma televisivo &quot;Ballando Con Le Stelle&quot;.</rdfs:comment>
+        <rdfs:label>RuoloTodaroBallando</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#TargetAdulti -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#TargetAdulti">
+        <rdfs:comment>Rappresenta il segmento di pubblico composto da spettatori in età adulta.</rdfs:comment>
+        <rdfs:label>TargetAdulti</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#TargetFamiglie -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#TargetFamiglie">
+        <rdfs:comment xml:lang="it">Rappresenta un pubblico di tipo trasversale (co-viewing), composto da interi nuclei familiari (adulti, bambini e anziani che guardano la televisione insieme). E&apos; spesso il target di riferimento dei grandi show di prima serata del sabato sera.</rdfs:comment>
+        <rdfs:label>TargetFamiglie</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#TargetRagazzi -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/digirolamoiris/ontologies/tvprograms#TargetRagazzi">
+        <rdfs:comment xml:lang="it">Identifica la fascia di pubblico giovane, teenager, caratterizzato da una fruizione dinamica .</rdfs:comment>
+        <rdfs:label>TargetRagazzi</rdfs:label>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
